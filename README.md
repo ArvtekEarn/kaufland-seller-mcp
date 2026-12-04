@@ -1,5 +1,7 @@
 # kaufland-seller-mcp
 
+<!-- mcp-name: io.github.ArvtekEarn/kaufland-seller-mcp -->
+
 Read-only, privacy-first [MCP](https://modelcontextprotocol.io) server for sellers on **Kaufland Global Marketplace**
 (storefronts DE, AT, CZ, SK, PL, FR, IT, ES, NL). Ask Claude (or any MCP client) about your own account:
 

@@ -1,6 +1,6 @@
 [project]
 name = "kaufland-seller-mcp"
-version = "0.1.0"
+version = "0.1.2"
 description = "Read-only, privacy-first MCP server for Kaufland Global Marketplace sellers (DE, AT, CZ, SK, PL, FR, IT, ES, NL): ask Claude about your orders, offers, buy box, returns and tickets"
 readme = "README.md"
 requires-python = ">=3.10"

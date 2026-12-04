@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ArvtekEarn/kaufland-seller-mcp",
-  "description": "Read-only seller data on Kaufland marketplace (DE, AT, CZ, SK, PL, FR, IT, ES, NL). Buyer PII stripped.",
+  "description": "Read-only Kaufland marketplace seller data (9 storefronts), buyer PII stripped",
   "repository": {"url": "https://github.com/ArvtekEarn/kaufland-seller-mcp", "source": "github"},
-  "version": "0.1.0",
+  "version": "0.1.2",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "kaufland-seller-mcp",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "transport": {"type": "stdio"},
       "environmentVariables": [
         {"name": "KAUFLAND_CLIENT_KEY", "description": "Seller portal > Settings > API: Client Key", "isRequired": true, "isSecret": true},
