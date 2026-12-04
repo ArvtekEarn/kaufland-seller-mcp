@@ -1,0 +1,349 @@
+{
+ "/assortment-coverage/insights": [
+  "limit",
+  "offset"
+ ],
+ "/attributes": [
+  "limit",
+  "locale",
+  "offset",
+  "storefront"
+ ],
+ "/attributes/by-name/{name}": [
+  "locale",
+  "name",
+  "storefront"
+ ],
+ "/attributes/search": [
+  "limit",
+  "locale",
+  "offset",
+  "q",
+  "storefront"
+ ],
+ "/attributes/{id_attribute}": [
+  "id_attribute",
+  "locale",
+  "storefront"
+ ],
+ "/attributes/{id_attribute}/shared-set": [
+  "id_attribute",
+  "limit",
+  "locale",
+  "offset",
+  "q"
+ ],
+ "/attributes/{id_attribute}/shared-set-values": [
+  "id_attribute",
+  "locale"
+ ],
+ "/buybox": [
+  "condition",
+  "id_product",
+  "limit",
+  "storefront"
+ ],
+ "/carriers": [],
+ "/categories": [
+  "id_parent",
+  "limit",
+  "locale",
+  "offset",
+  "q",
+  "storefront"
+ ],
+ "/categories/tree": [
+  "locale",
+  "storefront"
+ ],
+ "/categories/{id_category}": [
+  "embedded",
+  "id_category",
+  "locale",
+  "storefront"
+ ],
+ "/contacts/manufacturers/{manufacturer_name}": [
+  "manufacturer_name"
+ ],
+ "/contacts/products/{ean}": [
+  "ean"
+ ],
+ "/import-files/inventory-command": [
+  "limit",
+  "offset",
+  "sort",
+  "status",
+  "storefront",
+  "ts_created_iso",
+  "ts_updated_iso"
+ ],
+ "/import-files/inventory-command/{id_import_file}": [
+  "id_import_file",
+  "storefront"
+ ],
+ "/import-files/inventory-feed": [
+  "limit",
+  "offset",
+  "sort",
+  "status",
+  "storefront",
+  "ts_created_iso",
+  "ts_updated_iso"
+ ],
+ "/import-files/inventory-feed/{id_import_file}": [
+  "id_import_file",
+  "storefront"
+ ],
+ "/import-files/order-command": [
+  "limit",
+  "offset",
+  "sort",
+  "status",
+  "ts_created_iso",
+  "ts_updated_iso"
+ ],
+ "/import-files/order-command/{id_import_file}": [
+  "id_import_file"
+ ],
+ "/info/locale": [],
+ "/info/storefront": [],
+ "/info/vat-indicators": [
+  "storefront"
+ ],
+ "/order-invoices": [
+  "limit",
+  "offset",
+  "storefront",
+  "ts_created_from_iso"
+ ],
+ "/order-invoices/{id_order}/{id_invoice}": [
+  "id_invoice",
+  "id_order"
+ ],
+ "/order-units": [
+  "fulfillment_type",
+  "id_offer",
+  "limit",
+  "offset",
+  "sort",
+  "status",
+  "storefront",
+  "ts_created_from_iso",
+  "ts_updated_from_iso"
+ ],
+ "/order-units/{id_order_unit}": [
+  "embedded",
+  "id_order_unit"
+ ],
+ "/orders": [
+  "fulfillment_type",
+  "limit",
+  "offset",
+  "storefront",
+  "ts_created_from_iso",
+  "ts_units_updated_from_iso"
+ ],
+ "/orders/{id_order}": [
+  "embedded",
+  "id_order"
+ ],
+ "/product-data/import-files": [
+  "limit",
+  "offset",
+  "sort",
+  "status",
+  "ts_created",
+  "ts_updated"
+ ],
+ "/product-data/import-files/{id_import_file}": [
+  "id_import_file"
+ ],
+ "/product-data/status/{ean}": [
+  "ean",
+  "locale"
+ ],
+ "/product-data/{ean}": [
+  "ean",
+  "locale"
+ ],
+ "/products/ean/{ean}": [
+  "ean",
+  "embedded",
+  "storefront"
+ ],
+ "/products/search": [
+  "embedded",
+  "limit",
+  "offset",
+  "q",
+  "storefront"
+ ],
+ "/products/{id_product}": [
+  "embedded",
+  "id_product",
+  "storefront"
+ ],
+ "/reports": [
+  "limit",
+  "offset",
+  "sort",
+  "storefront"
+ ],
+ "/reports/{id_report}": [
+  "id_report"
+ ],
+ "/return-units": [
+  "fulfillment_type",
+  "limit",
+  "offset",
+  "sort",
+  "status",
+  "storefront",
+  "ts_created_from_iso"
+ ],
+ "/return-units/{id_return_unit}": [
+  "embedded",
+  "id_return_unit"
+ ],
+ "/returns": [
+  "fulfillment_type",
+  "limit",
+  "offset",
+  "sort",
+  "status",
+  "storefront",
+  "tracking_code",
+  "ts_created_from_iso",
+  "ts_updated_from_iso"
+ ],
+ "/returns/{id_return}": [
+  "embedded",
+  "id_return"
+ ],
+ "/shipping-addresses": [
+  "limit",
+  "offset",
+  "order_ids",
+  "order_unit_ids",
+  "sort",
+  "storefront"
+ ],
+ "/shipping-groups": [
+  "limit",
+  "offset",
+  "storefront"
+ ],
+ "/shipping-groups/{id_shipping_group}": [
+  "id_shipping_group",
+  "storefront"
+ ],
+ "/similar-products/buybox": [
+  "condition",
+  "ean",
+  "id_product",
+  "storefront"
+ ],
+ "/similar-products/groups": [
+  "limit",
+  "offset",
+  "storefront"
+ ],
+ "/status/ping": [],
+ "/subscriptions": [
+  "event_name",
+  "limit",
+  "offset",
+  "storefront"
+ ],
+ "/subscriptions/{id_subscription}": [
+  "id_subscription"
+ ],
+ "/tickets": [
+  "fulfillment_type",
+  "id_buyer",
+  "limit",
+  "offset",
+  "open_reason",
+  "sort",
+  "status",
+  "storefront",
+  "topic",
+  "ts_created_from_iso",
+  "ts_updated_from_iso"
+ ],
+ "/tickets/messages": [
+  "fulfillment_type",
+  "limit",
+  "offset",
+  "sort",
+  "ts_created_from_iso"
+ ],
+ "/tickets/{id_ticket}": [
+  "embedded",
+  "id_ticket"
+ ],
+ "/units": [
+  "ean",
+  "embedded",
+  "fulfillment_type",
+  "id_offer",
+  "id_product",
+  "limit",
+  "offset",
+  "storefront"
+ ],
+ "/units/{id_unit}": [
+  "embedded",
+  "id_unit",
+  "storefront"
+ ],
+ "/variant-suggestions/feed": [
+  "limit",
+  "offset",
+  "sort",
+  "status",
+  "ts_created",
+  "ts_updated"
+ ],
+ "/variant-suggestions/feed/{id_import_file}": [
+  "id_import_file"
+ ],
+ "/volume-discounts": [
+  "ean",
+  "end_date",
+  "id_product",
+  "limit",
+  "offset",
+  "sort",
+  "start_date",
+  "status",
+  "storefront"
+ ],
+ "/vouchers": [
+  "ean",
+  "id_product",
+  "limit",
+  "offset",
+  "search_term",
+  "sort",
+  "status",
+  "storefront"
+ ],
+ "/vouchers/{id_voucher}": [
+  "id_voucher"
+ ],
+ "/vouchers/{id_voucher}/products": [
+  "id_product",
+  "id_voucher",
+  "limit",
+  "offset",
+  "sort"
+ ],
+ "/warehouses": [
+  "limit",
+  "offset"
+ ],
+ "/warehouses/{id_warehouse}": [
+  "id_warehouse"
+ ]
+}

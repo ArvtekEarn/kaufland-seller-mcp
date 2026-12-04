@@ -1,0 +1,35 @@
+[project]
+name = "kaufland-seller-mcp"
+version = "0.1.0"
+description = "Read-only, privacy-first MCP server for Kaufland Global Marketplace sellers (DE, AT, CZ, SK, PL, FR, IT, ES, NL): ask Claude about your orders, offers, buy box, returns and tickets"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2", "httpx>=0.27"]
+license = {text = "MIT"}
+authors = [{name = "ArvtekEarn"}]
+keywords = ["mcp", "kaufland", "marketplace", "seller", "claude", "model-context-protocol", "ecommerce", "kaufland-marketplace", "seller-api"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Office/Business",
+  "Natural Language :: German",
+  "Natural Language :: English",
+]
+
+[project.urls]
+Homepage = "https://github.com/ArvtekEarn/kaufland-seller-mcp"
+Issues = "https://github.com/ArvtekEarn/kaufland-seller-mcp/issues"
+
+[project.scripts]
+kaufland-seller-mcp = "kaufland_mcp.server:main"
+
+[project.optional-dependencies]
+test = ["pytest", "respx"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["kaufland_mcp"]
