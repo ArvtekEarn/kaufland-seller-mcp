@@ -43,7 +43,16 @@ def sign(method: str, uri: str, body: str, timestamp: int, secret: str) -> str:
     return hmac.new(secret.encode(), msg.encode(), hashlib.sha256).hexdigest()
 
 
-class KauflandError(RuntimeError):
+try:  # mcp >= 2 only shows the message of a ToolError to the client
+    from mcp.server.mcpserver.exceptions import ToolError as _Base
+except ImportError:  # mcp 1.x
+    try:
+        from mcp.server.fastmcp.exceptions import ToolError as _Base
+    except ImportError:
+        _Base = RuntimeError
+
+
+class KauflandError(_Base):
     pass
 
 
